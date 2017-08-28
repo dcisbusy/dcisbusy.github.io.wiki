@@ -66,4 +66,4 @@ Order from the Bike Project, or buy replacement parts from Chain Reaction Cycles
 
 [[File:0bikemap-standard.jpg]]
 
-[http://www.whycycle.co.uk/cms-files/0bikemap-standard.jpg]
+[[http://www.whycycle.co.uk/cms-files/0bikemap-standard.jpg|alt="Bike Map"]]
