@@ -2,6 +2,8 @@ Martin is a [http://www.thebikelist.co.uk/marin/san-anselmo-2011 2011 Marin San 
 
 __TOC__
 
+[[http://www.whycycle.co.uk/cms-files/0bikemap-standard.jpg|alt="Bike Map"]]
+
 == Checks, Repairs and New Parts ==
 *29/1/17: Changed Swisstop brake pads - lasted from April 2016 to January 2017, 10 months. Also adjusted gears: the front deraileur cable was VERY stiff - loosened up after lubricating the cables and housing. 
 *9/12/16: Replaced cassette and chain. It was skipping after ~3500km / 2100 miles.
@@ -64,6 +66,3 @@ Order from the Bike Project, or buy replacement parts from Chain Reaction Cycles
 - How to take off the head set? Is that what it's called? The stem and the handlebars, anyway.
 >>  Update Brain from notes in diary about cassette etc.
 
-[[File:0bikemap-standard.jpg]]
-
-[[http://www.whycycle.co.uk/cms-files/0bikemap-standard.jpg|alt="Bike Map"]]
