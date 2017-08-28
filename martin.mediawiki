@@ -5,7 +5,7 @@ __TOC__
 [[http://www.whycycle.co.uk/cms-files/0bikemap-standard.jpg|alt="Bike Map"]]
 
 == Checks, Repairs and New Parts ==
-*29/1/17: Changed Swisstop brake pads - lasted from April 2016 to January 2017, 10 months. Also adjusted gears: the front deraileur cable was VERY stiff - loosened up after lubricating the cables and housing. 
+*29/1/17: Changed Swisstop brake pads - lasted from April 2016 to January 2017, 10 months. Also adjusted gears: the front deraileur cable was VERY stiff - loosened up after lubricating the cables and housing.
 *9/12/16: Replaced cassette and chain. It was skipping after ~3500km / 2100 miles.
 *29/11/16: Replaced all spokes on cassette side, plus one on other side. They'd been damaged by the chain slipping when my rear mech hanger got bent. One spoke had snapped, the others were soon to go as well!
 *9/10/16: Checked chain, still good in length - but apparently that doesn't mean much if it's still skipping! Perhaps the chain doesn't need replacing but I did anyway (9/12/16).
@@ -32,7 +32,7 @@ Order from the Bike Project, or buy replacement parts from Chain Reaction Cycles
 
 ===Crankset===
 *Cranks: Shimano FC-M411 175mm. My inside leg measurement: 81cm. [http://myra-simon.com/bike/cranks.html Recommended crank arm length: 165cm.] When touring, you probably want longer crank arms, but longer crank arms might hurt the knees. [https://www.stevehoggbikefitting.com/bikefit/2011/06/crank-length-which-one/] Cranks must be compatible with chain rings and the taper of the bottom bracket.
-*Chain rings: 
+*Chain rings:
 *Bottom bracket:
 *Front mech: Shimano Deore XT M771 Conventional 9sp Front Mech 28.6mm/31.8mm/34.9mm £24.49.
 
@@ -45,7 +45,7 @@ Order from the Bike Project, or buy replacement parts from Chain Reaction Cycles
 
 ====Other====
 * Brake blocks: [http://www.wiggle.co.uk/swissstop-flash-pro-green-alloy-rim-brake-pads/ SwissStop Flash Pro Green Alloy Rim Brake Pads]
-* Pedals: MKS Sylvan Touring Aluminium Cycling Cycle Commuter Bike Road Pedals 9/16" 
+* Pedals: MKS Sylvan Touring Aluminium Cycling Cycle Commuter Bike Road Pedals 9/16"
 * Lights:
 
 
@@ -61,8 +61,7 @@ Order from the Bike Project, or buy replacement parts from Chain Reaction Cycles
 * [[Pedals and Cranks]]
 * [[Head set]]
 
-- Taking off cranks, especially the chain ring. That little tool - what's it called, what does it look like? How do you use it?
-- Which way to twist to get the pedals off and the cranks. That's a classic confusion.
-- How to take off the head set? Is that what it's called? The stem and the handlebars, anyway.
->>  Update Brain from notes in diary about cassette etc.
-
+==== Questions ====
+* Taking off cranks, especially the chain ring. That little tool - what's it called, what does it look like? How do you use it?
+* Which way to twist to get the pedals off and the cranks. That's a classic confusion.
+* How to take off the head set? Is that what it's called? The stem and the handlebars, anyway.
