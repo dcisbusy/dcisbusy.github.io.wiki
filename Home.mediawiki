@@ -1,8 +1,8 @@
 This brain has three progressive purposes:
 
-1. To direct new learning. (Input)
-1. For storage of accumulated information and knowledge. (Storage)
-1. As an incubator for creation. (Output)
+# To direct new learning. (Input)
+# For storage of accumulated information and knowledge. (Storage)
+# As an incubator for creation. (Output)
 
 What is my daily schedule of writing, marketing and helping others?
 
@@ -16,7 +16,7 @@ What is my daily schedule of writing, marketing and helping others?
 
 Also travels, trips and experiences. Lecture reviews, article reviews, book reviews.
 
-## Things I want to learn
+== Things I want to learn ==
 * Front mech maintenance
 * Yoga
 * Brain stuff...
@@ -25,45 +25,52 @@ Also travels, trips and experiences. Lecture reviews, article reviews, book revi
 * Coding
 
 Wiki:
-* Password protect?
+* Protection against brute force attacks? Htaccess lock?
+* [[How to backup Mediawiki Brain]]
 
-## Running
-* [Race Time Predictor](http://www.runnersworld.com/tools/race-time-predictor)
+== Running ==
+* [http://www.runnersworld.com/tools/race-time-predictor Race Time Predictor]
 
-## [[:Category:Psychology|Psychology]]
+== [[:Category:Psychology|Psychology]] ==
 [[Statistical Significance]]
 
-## [[:Category:Cycling|Cycling]]
+== [[:Category:Cycling|Cycling]] ==
 [[Martin]]
 
 [[:Category:Bike Maintenance]]
 
 [[Long Distance]]
 
-["Dutch Reach": Open your car door with your left hand (in the UK)](http://99percentinvisible.org/article/dutch-reach-clever-workaround-keep-cyclists-getting-doored/)
+[http://99percentinvisible.org/article/dutch-reach-clever-workaround-keep-cyclists-getting-doored/ "Dutch Reach": Open your car door with your left hand (in the UK)]
 
-## [[:Category:Recipes|Recipes]]
+== [[:Category:Recipes|Recipes]]  ==
 * [[Sambal Goreng Telor (Chilli-Fried Eggs)]]
-* [Eccles Cakes](http://www.deliaonline.com/recipes/international/european/british/traditional-lancashire-eccles-cakes)
+* [http://www.deliaonline.com/recipes/international/european/british/traditional-lancashire-eccles-cakes Eccles Cakes]
 * Shakshuka:
-  1. Cook a melange of vegetables - aubergine, peppers, carrots - however you like - roasted, fried, steamed. Use cumin, paprika, cayenne pepper.
-  1. When cooked, add to a big pan and simmer with chopped tinned tomatos until reduced.
-  1. Stir in some feta cheese.
-  1. Crack eggs on top.
-  1. Whack in the oven at about 190C until the eggs are baked (7-10 minutes).
-  1. Serve with chopped coriander.
+*# Cook a melange of vegetables - aubergine, peppers, carrots - however you like - roasted, fried, steamed. Use cumin, paprika, cayenne pepper.
+*# When cooked, add to a big pan and simmer with chopped tinned tomatos until reduced.
+*# Stir in some feta cheese.
+*# Crack eggs on top.
+*# Whack in the oven at about 190C until the eggs are baked (7-10 minutes).
+*# Serve with chopped coriander.
 
 
-## [[:Category:Writing]]
-* [[Book Reviews]]
-* [[Corpus Linguistics for Writers]]
+== [[:Category:Writing]] ==
+*[[Book Reviews]]
+*[[Corpus Linguistics for Writers]]
 
-## Computer: Acer
+== Computer: HP Pavilion g6-2213sa ==
+* fn+esc for System Information.
 
-## [[:Category:Health]]
-*  [Snake Oil Supplements?](http://www.informationisbeautiful.net/visualizations/snake-oil-supplements/) Data from September 2015. Evidence is shaky for most supplements.
+== [[:Category:Health]]==
+* Supplements [http://www.informationisbeautiful.net/visualizations/snake-oil-supplements/ Snake Oil Supplements?] Data from September 2015. Evidence is shaky for most supplements.
 * Creatine for vegetarians.
 * [[FODMAP Diet]]
 
-## Wiki Help
-* [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+== Wiki Help ==
+* [https://en.wikipedia.org/wiki/Wikipedia:Keyboard_shortcuts Keyboard Shortcuts]
+* Consult the [http://meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
+* [http://www.mediawiki.org/wiki/Manual:Configuration_settings Configuration settings list]
+* [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
+* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
+* [[MediaWiki:Sidebar|Sidebar]]
