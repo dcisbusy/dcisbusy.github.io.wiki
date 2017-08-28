@@ -24,9 +24,7 @@ Also travels, trips and experiences. Lecture reviews, article reviews, book revi
 * How to run own server? How do servers work? Practical projects that teach me things...
 * Coding
 
-Wiki:
-* Protection against brute force attacks? Htaccess lock?
-* [[How to backup Mediawiki Brain]]
+
 
 == Running ==
 * [http://www.runnersworld.com/tools/race-time-predictor Race Time Predictor]
@@ -67,10 +65,6 @@ Wiki:
 * Creatine for vegetarians.
 * [[FODMAP Diet]]
 
-== Wiki Help ==
-* [https://en.wikipedia.org/wiki/Wikipedia:Keyboard_shortcuts Keyboard Shortcuts]
-* Consult the [http://meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
-* [http://www.mediawiki.org/wiki/Manual:Configuration_settings Configuration settings list]
-* [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
-* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
-* [[MediaWiki:Sidebar|Sidebar]]
+== Wiki ==
+* Password protect?
+* How to make words wrap, especially for mobile!
