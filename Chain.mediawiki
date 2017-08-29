@@ -1,0 +1,14 @@
+Martin runs a 9 speed chain with SRAM powerlink for quick release '''''(number of links?)'''''. Use pliers to undo a powerlink, or a twist of brake cable. http://sheldonbrown.com/images/quick-link-removal.jpg
+
+== Measuring Chain Wear ==
+Don't bother with a clever tool, simply use a ruler to measure between link pins.
+*12 links in 12", 10 links in 25.4cm or 15 in 38.1cm = Brand new!
+*Up to 12 1/16", 25.5cm or 38.25cm = All is well.
+*Beyond 12 1/16", 25.5cm or 38.3cm = Replace the chain, but the sprockets are probably undamaged (check them anyway).
+*12 1/8", 25.7cm or 38.5cm = You have left it too long, and the sprockets (at least the favorite ones) will be too badly worn.
+**If you replace a chain at this point, without replacing the sprockets, it may run okay and not skip, but the worn sprockets will cause the new chain to wear much faster than it should, until it catches up with the wear state of the sprockets.
+**If the link pin is beyond this point, a new chain will almost certainly skip on the worn sprockets, especially the smaller ones.
+
+[http://sheldonbrown.com/chain-wear.html Chain Wear - Sheldon Brown]
+
+== How to Fit a New Chain ==

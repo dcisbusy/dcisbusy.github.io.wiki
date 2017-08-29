@@ -1,0 +1,32 @@
+=== Hypotheses ===
+* A null hypothesis. This is the hypothesis that the experiment had no effect on the sample population. <blockquote>"it is extremely unlikely that the sample groups will ever exactly equal the null hypothesis value. Consequently, the devil’s advocate position is that the observed difference in the sample does not reflect a true difference between populations." [http://blog.minitab.com/blog/adventures-in-statistics/how-to-correctly-interpret-p-values How to correctly interpret p-values]</blockquote>
+* An alternative hypothesis. This is the hypothesis that the sample "provides enough evidence that you can reject the null hypothesis for the entire population". [http://blog.minitab.com/blog/adventures-in-statistics/how-to-correctly-interpret-p-values]
+** If your H1 predicts the direction of change, then you'll do a 1-tailed test.
+** If you're unsure of the direction of change, then you'll do a 2-tailed test.
+
+=== Significance Levels ===
+* p<0.05 means you'll reject the null hypothesis if your sample has less than a 5% probability. This implies that your probability of ''incorrectly'' rejecting a true null hypothesis (a false positive result) is at least 23% and typically closer to 50%. This means you shouldn't depend too much on one study giving results at p<0.05. P-values are not error rates.
+* p<0.01 means less than a 1% probability. Your probability of incorrectly rejecting a true null hypothesis at this level is at least 7% and typically closer to 15%.[http://blog.minitab.com/blog/adventures-in-statistics/how-to-correctly-interpret-p-values]
+* '''Significance needs to get down to p=0.001 before you have a fairly low chance of a false positive result.'''[http://blog.minitab.com/blog/adventures-in-statistics/five-guidelines-for-using-p-values] When p<0.001, successful replicability of psychology experiments rose above 60%.[http://blog.minitab.com/blog/adventures-in-statistics/p-values-and-the-replication-of-experiments]
+
+=== Stats ===
+* The overall population mean: this is what you will be comparing to.
+* Your sample mean or statistic: this is what you want to compare to the overall population.
+* The standard deviation from the mean of the overall population.
+* The n value: the size of your ''sample'' population.
+* Your degrees of freedom is the ''population'' size minus 1: "the sample variance has N − 1 degrees of freedom, since it is computed from N random scores minus the only 1 parameter estimated as intermediate step, which is the sample mean".[https://en.wikipedia.org/wiki/Degrees_of_freedom_(statistics)]
+* The t value: the number of SDs your sample is from the overall population mean.
+* The p value: the probability that you'd get a result like this due to random sampling error, assuming the null hypothesis is correct. It is NOT the probability that the null hypothesis is true.
+
+Now you can compare your p-value with the levels of significance. If there's less than a 5% or 1% chance of getting this result if the null hypothesis is true, usually we reject the null hypothesis. But remember that the data is only suggestive as long as no replication exists.
+
+=== Number Crunching ===
+In Excel, you can use the TDIST function to compare one sample to the population: =TDIST(t-value of your sample;population size-1;1 or 2 tails).
+
+[https://www.youtube.com/watch?v=DTiegJgxvlQ Video on using TDIST]
+
+[https://www.youtube.com/watch?v=BlS11D2VL_U Video on using TTEST to compare two sets of data]
+
+=== Warnings ===
+* Replication is crucial. One p<0.05 study is nowhere near enough to prove a hypothesis.<blockquote>But "if you have two independent studies that each produced a P value of 0.05, you can multiply the P values to obtain a probability of 0.0025 for both studies. However, you must include both the significant and insignificant studies in a series of similar studies, and not cherry pick only the significant studies."</blockquote>
+* Confidence intervals are important. <blockquote>For example, an AIDS vaccine study in Thailand obtained a P value of 0.039. Great! This was the first time that an AIDS vaccine had positive results. However, the confidence interval for effectiveness ranged from 1% to 52%. That’s not so impressive...the vaccine may work virtually none of the time up to half the time. The effectiveness is both low and imprecisely estimated. Avoid thinking about studies only in terms of whether they are significant or not. Ask yourself; is the effect size precisely estimated and large enough to be important?[http://blog.minitab.com/blog/adventures-in-statistics/five-guidelines-for-using-p-values][http://blog.minitab.com/blog/adventures-in-statistics/when-should-i-use-confidence-intervals-prediction-intervals-and-tolerance-intervals]</blockquote>

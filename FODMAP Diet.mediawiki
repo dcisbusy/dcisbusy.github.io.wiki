@@ -1,0 +1,22 @@
+* http://ncp.sagepub.com.ejournals.alumni.ucl.ac.uk/content/30/5/665.full.pdf+html
+* http://ncp.sagepub.com.ejournals.alumni.ucl.ac.uk/content/28/3/300.full.pdf+html
+* http://tag.sagepub.com.ejournals.alumni.ucl.ac.uk/content/5/4/261.full.pdf+html
+
+===Problem Compounds===
+*Free fructose: 45% of IBS sufferers have fructose malabsorption. "Free" = without other sugars accompanying the fructose, i.e. glucose(?). (Honey, apples, pears, watermelon, mango)
+*Lactose (sugar found in milk): Only restrict if you have an intolerance (25% of IBS sufferers). Ingest no more than 7g. Double cream ~4g/100ml. Hence why it's acceptable.
+*Fructans: Humans can't break these down, we don't have the enzymes. (Wheat, rye, onions, garlic, artichokes)
+*Galactans: Likewise. (Legumes)
+*Polyols are sugar alcohols. Usually well-absorbed. (Sorbitol: Apples, pears, stone fruits / Mannitol: mushrooms, cauliflower + sugar-free sweeteners)
+
+===Notes===
+* This diet is also testing non-coeliac gluten intolerance.
+* FODMAPs are not necessarily the cause of IBS, but a trigger.
+* Typical Australian diet is 23.7g/d FODMAPs. Aim for <0.5g FODMAPs per meal and <3g FODMAPs per day.
+* FODMAPs can cause mild depression in women with IBS, fructose and lactose malabsorption.
+* Patients with IBS have fewer Lactobacillus and Bifidobacterium species in their intestinal flora. Increased tolerance for FODMAPs could be achieved by replacing these bacteria (but watch out for FODMAPs in the bacteria pills!).
+* When reintroducing, reintroduce fructans and galactans last - they're the hardest to absorb.
+* Rechallenge includes consumption of, for example, fructose (2 tsp honey), lactose (125–250mL milk or 200 g yogurt), fructans (2 slices wheat bread or 1 clove of garlic), galactans (1/2 cup lentils or legumes), sorbitol (4 dried apricot halves), and mannitol (1/2 cup mushrooms).
+* Also research food chemical intolerances. Salicylate allergy for example.
+* A strict, long-term, low FODMAP diet is not recommended. Rather, after achieving good symptomatic response, reintroduce FODMAP foods as soon as possible to find the level of food restriction to adequately control symptoms without encountering nutrition imbalance.
+* Wheat may provoke symptoms for several reasons: autoimmune disorder trigger, high fructans contents and member of the family of highly fermentable FODMAPs, and high IgE-mediated and non–IgE-mediated allergenicity (it's among the top 8 food allergens).

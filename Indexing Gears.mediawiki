@@ -1,0 +1,44 @@
+Make these adjustments in this order and first make sure that:
+* The mech hanger is aligned.
+* The mech isn't bent.
+
+== B Screw ==
+Pulls the mech toward or away from the cassette. Bad adjustment leads to sloppy gear changing or rattling during riding.
+
+Adjust the B Screw until there is a ~1cm gap between jockey wheel and the largest sprocket on the rear cassette. Pull back the mech so that there isn't any pressure on the screw while adjusting.
+
+
+<embedvideo service="youtube">https://www.youtube.com/watch?v=y3x13dD0UiQ</embedvideo>
+
+== H Limit ==
+Stops the chain falling off the smallest sprocket ([[how gears work|the highest gear]]) on the rear cassette.
+
+# You can make this adjustment without any tension on the cable at all - undo the bolt altogether. This will make sure that you can hit the highest gears.
+# Put the chain on the smallest cog at the back and the biggest ring at the front, so that the chain is in a straight line.
+# Adjust the H screw until the top jockey wheel is in line with smallest sprocket. Screwing in clockwise moves it inwards towards the bigger cogs.
+# Make sure the barrel adjuster is a few turns loose and then put the gear cable back under tension.
+
+== L Limit ==
+Stops the chain falling off the largest sprocket (the lowest gear) on the rear cassette.
+
+# Put the chain on the largest cog at the back and the smallest ring at the front. Or just push the mech by hand as far as it will go.
+# Adjust L screw until top jockey wheel is in line with largest sprocket. Screwing in clockwise moves it outwards towards the smaller cogs.
+
+== Indexing ==
+Minor adjustments to tension so that the chain moves smoothly between gears.
+
+# Put the chain on the smallest rings on both front and back.
+# Move up one using the shifter. If the chain doesn't shift, unscrew barrel adjuster anticlockwise (thereby increasing tension).
+# Do first one, test, then next one, test up and down.
+# Then try the rest.
+# Then test on the larger front chain rings.
+# If it's slow going down the cassette, turn clockwise on the barrel adjuster to reduce tension.
+
+'''Troubleshooting:'''
+* If going up the cassette (to lower gears) is good, but down (to higher gears) bad, then you probably have damaged cables.
+* If the gears work fine on the workstand, but not on the road, then your chain and cassette are probably worn.
+* Check wheel alignment.
+* Check alignment of mech hanger. There's a specialist tool for doing this.
+
+
+<embedvideo service="youtube">https://www.youtube.com/watch?v=Bbk5RcH0bbQ</embedvideo>
