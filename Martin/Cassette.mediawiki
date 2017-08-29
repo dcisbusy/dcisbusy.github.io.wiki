@@ -6,6 +6,8 @@ There is no sure-fire way!
 
 https://www.youtube.com/watch?v=a-7SWfQeqXI
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/a-7SWfQeqXI?rel=0&amp;controls=0&amp;showinfo=0" frameborder="0" allowfullscreen></iframe>
+
 ===Replacing cassette===
 * Make sure you've got the right replacement type!
 * To undo a cassette you'll need a chain whip, a spindle tool and an adjustable wrench.
