@@ -4,15 +4,7 @@ This brain has three progressive purposes:
 # For storage of accumulated information and knowledge. (Storage)
 # As an incubator for creation. (Output)
 
-What is my daily schedule of writing, marketing and helping others?
-
-[[Things I]]: Week by week review of the year.
-
-[[Jar of Awesome]]: Progress and achievement.
-
 [[List of Fun]]
-
-[[Special:Categories|See all categories.]]
 
 Also travels, trips and experiences. Lecture reviews, article reviews, book reviews.
 
