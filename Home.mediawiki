@@ -21,10 +21,10 @@ Also travels, trips and experiences. Lecture reviews, article reviews, book revi
 == Running ==
 * [http://www.runnersworld.com/tools/race-time-predictor Race Time Predictor]
 
-== [[:Category:Psychology|Psychology]] ==
+== Psychology ==
 [[Statistical Significance]]
 
-== [[:Category:Cycling|Cycling]] ==
+== Cycling ==
 [[Martin]]
 
 [[:Category:Bike Maintenance]]
@@ -33,7 +33,7 @@ Also travels, trips and experiences. Lecture reviews, article reviews, book revi
 
 [http://99percentinvisible.org/article/dutch-reach-clever-workaround-keep-cyclists-getting-doored/ "Dutch Reach": Open your car door with your left hand (in the UK)]
 
-== [[:Category:Recipes|Recipes]]  ==
+== Recipes ==
 * [[Sambal Goreng Telor (Chilli-Fried Eggs)]]
 * [http://www.deliaonline.com/recipes/international/european/british/traditional-lancashire-eccles-cakes Eccles Cakes]
 * Shakshuka:
@@ -45,14 +45,13 @@ Also travels, trips and experiences. Lecture reviews, article reviews, book revi
 *# Serve with chopped coriander.
 
 
-== [[:Category:Writing]] ==
+== Writing ==
 *[[Book Reviews]]
 *[[Corpus Linguistics for Writers]]
 
-== Computer: HP Pavilion g6-2213sa ==
-* fn+esc for System Information.
+== Computer: Acer ==
 
-== [[:Category:Health]]==
+== Health==
 * Supplements [http://www.informationisbeautiful.net/visualizations/snake-oil-supplements/ Snake Oil Supplements?] Data from September 2015. Evidence is shaky for most supplements.
 * Creatine for vegetarians.
 * [[FODMAP Diet]]
