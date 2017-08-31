@@ -1,4 +1,4 @@
-https://i.stack.imgur.com/mA7eN.gif
+[https://i.stack.imgur.com/mA7eN.gif]
 
 ==Chain ring wear==
 The chain rings shouldn't wear as fast as the cassette, because they don't do much: just carry the chain, and, to a far lesser degree, aid its transfer to the other rings. So just make sure that the profile of the teeth is healthy: not "narrowed, flattened, bent over, or curved in the opposite direction of the chain travel". [https://roadcyclinguk.com/how-to/maintenance/how-to-identify-the-signs-of-a-worn-drivetrain.html/2 More info here.]
@@ -7,10 +7,7 @@ Other comments on worn chain ring teeth: "like a circular saw blade", "a shark f
 
 https://thumbor-static.factorymedia.com/cVVThiSFjZPKGbFpvYJMmBwriF0=/620x413/smart/http%3A%2F%2Fcdn.coresites.factorymedia.com%2Frcuk%2Fwp-content%2Fuploads%2F2014%2F01%2FChainringNewOld-620x413.jpg
 
-
-
-
-==Replacing the Chainset===
+===Replacing the Chainset===
 # Remove the pedals.
 #*Drive side: turn anti-clockwise, towards the back of the bike.
 #*Non-drive side: turn clockwise, also towards the back of the bike.
@@ -20,4 +17,4 @@ https://thumbor-static.factorymedia.com/cVVThiSFjZPKGbFpvYJMmBwriF0=/620x413/sma
 
 Make sure you have the correct taper (square, diamond) if you're replacing the crankset! [[Martin]] has the following chainrings: 48/38/28.
 
-<embedvideo service="youtube">https://www.youtube.com/watch?v=8B6LdZPa4M8</embedvideo>
+https://www.youtube.com/watch?v=8B6LdZPa4M8
