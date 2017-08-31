@@ -1,0 +1,48 @@
+The following quote taken from [http://www.whycycle.co.uk/buying-a-bike/bike-jargon-buster/bike-gears-explained/ Bike Gears Explained] with my additions in italics:
+
+<blockquote>
+In simple terms, a gear ratio on a bike refers to how many times the back wheel will rotate for each full turn of the crank arms (pedals).
+If we have a chainring ''(front)'' with 30 teeth and a sprocket ''(rear)'' with 30 teeth, there is no difference between the two; one full revolution of the pedals will result in one full revolution of the wheel. As a ratio, this is 1 to 1 (1:1).
+
+If we have a chainring with 30 teeth and a sprocket with 10 teeth, the chainring is 3 times bigger than the sprocket; one full revolution of the pedals will result in THREE full revolutions of the wheel. As a ratio, this is 3 to 1 (3:1).
+
+If we have a chainring with 20 teeth and a sprocket with 30 teeth, the chainring is only 2/3 the size of the sprocket; one full revolution of the pedals will result in TWO THIRDS of a revolution of the wheel. As a ratio, this is 2 to 3 (2:3).
+</blockquote>
+
+As a rule of thumb, therefore, the smallest chainring and the largest sprocket lead to easier or lower gears and the largest chainring and the smallest sprocket result in harder or higher gears - but how hard will depend on the ratio.
+
+[[Martin]] has the following gears:
+* Chainring: 48/38/28
+* Cassette: 11/13/15/17/20/23/26/30/34
+
+This results in gear ratios of:
+
+[[File:Gear_ratios.png]]
+
+[http://www.whycycle.co.uk/bike-gear-calculator/index.php Calculator.]
+
+==Choosing Gearing==
+[http://www.bicycle-touring-guide.com/touring-bicycle-gearing/ Some of the common front cranksets available for touring bicycles include:]
+*Compact double: 50/34
+*Road triple: 50/39/30
+*''Original Martin: 48/38/28''
+*Touring triple: 48/36/26
+*Expedition triple: 44/32/22
+*Mountain triple: 42/32/22
+
+Below are suggested high and low gear inches for different types of touring:
+*No load: High-125″, Low-30″
+*Light load: High-115″, Low-28″
+*Medium load: High-110″,Low-25″
+*Heavy load: High-108″,Low-22″
+*Heavy load with camping: High-100″,Low-18″
+*Extra heavy load, expedition: High-100″,Low-16″
+*Heavy load, mountain bike: High-98″,Low-16″
+
+Note 1: Duplicate gears are often GOOD.
+
+Note 2: The difference between adjacent chainrings ideally should not be larger than 16 teeth. [https://janheine.wordpress.com/2012/11/03/how-to-choose-your-chainrings/]
+
+'''Conclusion:''' Keep a 48/36/26 for general riding and get a 44/32/22 for touring. [http://www.cycletourer.co.uk/cycletouring/gears.shtml See the diagram here for 44/32/22 touring gear ratios.]
+
+Also note that apparently 9-speed cassettes are going out of style, replaced by 10 or 11-speed with double chain rings.
