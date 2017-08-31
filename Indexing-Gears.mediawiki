@@ -7,8 +7,7 @@ Pulls the mech toward or away from the cassette. Bad adjustment leads to sloppy 
 
 Adjust the B Screw until there is a ~1cm gap between jockey wheel and the largest sprocket on the rear cassette. Pull back the mech so that there isn't any pressure on the screw while adjusting.
 
-
-<embedvideo service="youtube">https://www.youtube.com/watch?v=y3x13dD0UiQ</embedvideo>
+https://www.youtube.com/watch?v=y3x13dD0UiQ
 
 == H Limit ==
 Stops the chain falling off the smallest sprocket ([[how gears work|the highest gear]]) on the rear cassette.
@@ -41,4 +40,4 @@ Minor adjustments to tension so that the chain moves smoothly between gears.
 * Check alignment of mech hanger. There's a specialist tool for doing this.
 
 
-<embedvideo service="youtube">https://www.youtube.com/watch?v=Bbk5RcH0bbQ</embedvideo>
+https://www.youtube.com/watch?v=Bbk5RcH0bbQ
