@@ -25,9 +25,7 @@ Also travels, trips and experiences. Lecture reviews, article reviews, book revi
 [[Statistical Significance]]
 
 == Cycling ==
-[[Martin]]
-
-[[:Category:Bike Maintenance]]
+[[martin]]
 
 [[Long Distance]]
 
