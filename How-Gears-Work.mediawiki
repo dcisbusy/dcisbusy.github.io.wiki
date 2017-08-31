@@ -11,13 +11,13 @@ If we have a chainring with 20 teeth and a sprocket with 30 teeth, the chainring
 
 As a rule of thumb, therefore, the smallest chainring and the largest sprocket lead to easier or lower gears and the largest chainring and the smallest sprocket result in harder or higher gears - but how hard will depend on the ratio.
 
-[[Martin]] has the following gears:
+[[martin]] has the following gears:
 * Chainring: 48/38/28
 * Cassette: 11/13/15/17/20/23/26/30/34
 
 This results in gear ratios of:
 
-[[File:Gear_ratios.png]]
+[[https://github.com/dcisbusy/dcisbusy.github.io/blob/master/images/Gear%20ratios.png]]
 
 [http://www.whycycle.co.uk/bike-gear-calculator/index.php Calculator.]
 
