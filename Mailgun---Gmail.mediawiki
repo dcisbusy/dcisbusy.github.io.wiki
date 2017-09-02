@@ -11,7 +11,6 @@
 DONE!
 
 == Sources ==
-https://simplyian.com/2015/01/07/Hacking-GMail-to-use-custom-domains-for-free/
-This is slightly out of date, but more or less right once you've got the DNS set up. The page is saved to Zotero.
-
-https://www.lifewire.com/how-to-change-the-default-sending-account-in-gmail-1171921
+* https://simplyian.com/2015/01/07/Hacking-GMail-to-use-custom-domains-for-free/
+** This is slightly out of date, but more or less right once you've got the DNS set up. The page is saved to Zotero.
+* https://www.lifewire.com/how-to-change-the-default-sending-account-in-gmail-1171921
