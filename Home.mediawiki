@@ -16,8 +16,6 @@ Also travels, trips and experiences. Lecture reviews, article reviews, book revi
 * How to run own server? How do servers work? Practical projects that teach me things...
 * Coding
 
-
-
 == Running ==
 * [http://www.runnersworld.com/tools/race-time-predictor Race Time Predictor]
 
@@ -47,7 +45,8 @@ Also travels, trips and experiences. Lecture reviews, article reviews, book revi
 *[[Book Reviews]]
 *[[Corpus Linguistics for Writers]]
 
-== Computer: Acer ==
+== Computer Stuff ==
+[[Mailgun + Gmail]] How to use Mailgun and Gmail for free custom emails
 
 == Health==
 * Supplements [http://www.informationisbeautiful.net/visualizations/snake-oil-supplements/ Snake Oil Supplements?] Data from September 2015. Evidence is shaky for most supplements.
