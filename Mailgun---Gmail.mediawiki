@@ -1,6 +1,3 @@
-https://simplyian.com/2015/01/07/Hacking-GMail-to-use-custom-domains-for-free/
-https://www.lifewire.com/how-to-change-the-default-sending-account-in-gmail-1171921
-
 # Sign up to Mailgun using the Gmail address you'll use.
 # Add the custom domain you want to use.
 # Set up the DNS records. I had trouble with this on Godaddy, but got it working with just the two TXT entries, both using just @ as the host. Not ideal, but it seems to be working so far.
@@ -12,3 +9,9 @@ https://www.lifewire.com/how-to-change-the-default-sending-account-in-gmail-1171
 # You might want to make this email account the default, in which case go to Gmail account settings, Accounts and Import. Then click Make Default next to your new email address.
 
 DONE!
+
+## Sources ##
+https://simplyian.com/2015/01/07/Hacking-GMail-to-use-custom-domains-for-free/
+This is slightly out of date, but more or less right once you've got the DNS set up. The page is saved to Zotero.
+
+https://www.lifewire.com/how-to-change-the-default-sending-account-in-gmail-1171921
