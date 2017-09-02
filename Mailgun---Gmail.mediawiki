@@ -10,7 +10,7 @@
 
 DONE!
 
-## Sources ##
+== Sources ==
 https://simplyian.com/2015/01/07/Hacking-GMail-to-use-custom-domains-for-free/
 This is slightly out of date, but more or less right once you've got the DNS set up. The page is saved to Zotero.
 
