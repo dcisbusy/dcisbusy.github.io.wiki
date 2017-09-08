@@ -1,6 +1,7 @@
 # Sign up to Mailgun using the Gmail address you'll use. https://app.mailgun.com
 # Add the custom domain you want to use.
 # Set up the DNS records. I had trouble with this on Godaddy, but got it working with just the two TXT entries, both using just @ as the host. Not ideal, but it seems to be working so far.
+## Delete all existing MX records. Seems to work!
 # Set up a new catch all route. Just select the Forward option and enter your Gmail address.
 # Set up the SMTP credentials, i.e. the username and password you want to use for your new domain.
 # Go to your Gmail account settings. https://mail.google.com/mail/u/0/#settings/accounts
