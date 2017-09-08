@@ -2,6 +2,7 @@
 # Add the custom domain you want to use.
 # Set up the DNS records. I had trouble with this on Godaddy, but got it working with just the two TXT entries, both using just @ as the host. Not ideal, but it seems to be working so far.
 ## Delete all existing MX records. Seems to work!
+## Couldn't get the CNAME to work. Perhaps because I'd deleted the MX for mail.domain.com?
 # Set up a new catch all route. Just select the Forward option and enter your Gmail address.
 # Set up the SMTP credentials, i.e. the username and password you want to use for your new domain.
 # Go to your Gmail account settings. https://mail.google.com/mail/u/0/#settings/accounts
