@@ -3,11 +3,11 @@
 # Set up the DNS records. I had trouble with this on Godaddy, but got it working with just the two TXT entries, both using just @ as the host. Not ideal, but it seems to be working so far.
 ## Delete all existing MX records. Seems to work!
 ## Couldn't get the CNAME to work. Perhaps because I'd deleted the MX for mail.domain.com?
-# Set up a new catch all route. Just select the Forward option and enter your Gmail address.
+# In Mailgun, set up a new catch all route. Just select the Forward option and enter your Gmail address.
 # Set up the SMTP credentials, i.e. the username and password you want to use for your new domain.
 # Go to your Gmail account settings. https://mail.google.com/mail/u/0/#settings/accounts
 # Click add another email address - to send from.  Insert your name and new email address. Go to the next page.
-# Your SMTP credentials are the same as you set up in 5. I used server as smtp.mailgun.org - not the default. I don't know if it makes a difference.
+# Your SMTP credentials are the same as you set up in 5, with the username as the full email address. I used server as smtp.mailgun.org - not the default. I don't know if it makes a difference.
 # You might want to make this email account the default, in which case go to Gmail account settings, Accounts and Import. Then click Make Default next to your new email address.
 
 DONE!
